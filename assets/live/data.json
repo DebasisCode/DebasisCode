@@ -1936,11 +1936,16 @@
           "date": "2026-11-30",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0,
+          "level": 0
         }
       ]
     ]
   },
-  "githubUpdatedAt": "2026-11-30T09:58:17.678Z",
+  "githubUpdatedAt": "2026-12-01T17:30:07.027Z",
   "leetcode": {
     "solved": {
       "all": 174,
@@ -1949,17 +1954,17 @@
       "hard": 10
     },
     "totals": {
-      "all": 4128,
+      "all": 4129,
       "easy": 979,
       "medium": 2154,
-      "hard": 995
+      "hard": 996
     },
     "rating": 1961,
     "contests": 6,
     "top": 3.29,
     "badge": "Knight"
   },
-  "leetcodeUpdatedAt": "2026-11-30T09:58:17.930Z",
+  "leetcodeUpdatedAt": "2026-12-01T17:30:07.289Z",
   "codeforces": {
     "rating": 1281,
     "maxRating": 1347,
@@ -2029,5 +2034,5 @@
       }
     ]
   },
-  "codeforcesUpdatedAt": "2026-11-30T09:58:18.533Z"
+  "codeforcesUpdatedAt": "2026-12-01T17:30:08.013Z"
 }
